@@ -1,0 +1,5 @@
+# Temp files from publish script
+*.png
+*.log
+__pycache__/
+*.pyc
